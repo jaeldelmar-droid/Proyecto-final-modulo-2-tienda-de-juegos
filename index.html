@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda Gamer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="contenedor">
+
+        <h1>🎮 Tienda Gamer</h1>
+
+        <!-- CATÁLOGO -->
+
+        <div class="catalogo">
+
+            <div class="card">
+                <h2>EA Sports FC 26</h2>
+                <p>RD$4,500</p>
+
+                <button onclick="agregarJuego('EA Sports FC 26', 4500)">
+                    Agregar al carrito
+                </button>
+            </div>
+
+            <div class="card">
+                <h2>GTA VI</h2>
+                <p>RD$6,000</p>
+
+                <button onclick="agregarJuego('GTA VI', 6000)">
+                    Agregar al carrito
+                </button>
+            </div>
+
+            <div class="card">
+                <h2>Call of Duty</h2>
+                <p>RD$2,000</p>
+
+                <button onclick="agregarJuego('Call of Duty', 2000)">
+                    Agregar al carrito
+                </button>
+            </div>
+
+        </div>
+
+        <!-- CARRITO -->
+
+        <div class="carrito">
+
+            <h2>🛒 Tu Carrito</h2>
+
+            <div id="listaCarrito">
+
+                <p>No hay juegos agregados.</p>
+
+            </div>
+
+            <hr>
+
+            <div class="total">
+
+                <h3 id="subtotal">
+                    Subtotal: RD$0
+                </h3>
+
+                <h3 id="descuento">
+                    Descuento: RD$0
+                </h3>
+
+                <h2 id="totalFinal">
+                    Total Final: RD$0
+                </h2>
+
+            </div>
+
+            <button class="comprar" onclick="comprar()">
+                Comprar
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
